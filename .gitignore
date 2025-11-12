@@ -1,1 +1,7 @@
 node_modules
+echo "node_modules/" > .gitignore
+echo ".env" >> .gitignore
+echo ".DS_Store" >> .gitignore
+echo "npm-debug.log*" >> .gitignore
+echo "yarn-debug.log*" >> .gitignore
+echo "yarn-error.log*" >> .gitignore
